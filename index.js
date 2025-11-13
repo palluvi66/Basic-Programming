@@ -8,3 +8,13 @@ function checkPrime(num) {
 
 checkPrime(11); 
 checkPrime(4);
+
+function checkEvenOdd(num) {
+    if( num%2===0) {
+        return "Even";
+    }else{
+        return "Odd";
+    }
+}
+checkEvenOdd(10);
+checkEvenOdd(7);
